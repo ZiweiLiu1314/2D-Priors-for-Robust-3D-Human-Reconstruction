@@ -1,0 +1,50 @@
+# Core dependencies
+torch==1.13.0
+torchvision==0.14.0
+torchaudio==0.13.0
+
+# Scientific computing
+numpy==1.23.5
+scipy==1.9.3
+scikit-image==0.19.3
+networkx==2.6.3
+
+# Image processing
+opencv-python==4.6.0.66
+Pillow==9.3.0
+imageio==2.22.4
+PyWavelets==1.4.1
+
+# 3D/Mesh processing
+trimesh==3.16.3
+PyOpenGL==3.1.5
+Shapely==2.0.1
+
+# Data handling & utilities
+pandas==1.5.2
+tqdm==4.64.1
+xxhash==3.2.0
+six==1.16.0
+
+# Visualization
+matplotlib==3.6.2
+decorator==5.1.1
+kiwisolver==1.4.4
+pyparsing==3.0.9
+python-dateutil==2.8.2
+cycler==0.11.0
+
+# Deep learning & vision models
+# Official OpenAI CLIP (from GitHub for latest version)
+clip @ git+https://github.com/openai/CLIP.git
+pytorch3d>=0.7.2  # 3D vision tasks (optional, install separately if needed)
+pytorch-msssim>=0.2.1  # MS-SSIM loss
+
+# Background removal
+rembg[gpu]>=0.0.46
+
+# Experiment tracking & logging
+wandb>=0.13.0
+
+# Development/utilities
+Cython>=0.29.32

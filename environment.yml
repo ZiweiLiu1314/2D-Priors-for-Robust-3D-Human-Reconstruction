@@ -1,0 +1,30 @@
+name: pifu
+channels:
+  - pytorch
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.8
+  - pytorch::pytorch=1.13.0
+  - pytorch::torchvision=0.14.0
+  - pytorch::torchaudio=0.13.0
+  - pytorch::pytorch-cuda=11.7
+  - numpy=1.23.5
+  - scipy=1.9.3
+  - scikit-image=0.19.3
+  - opencv=4.6.0
+  - pillow=9.3.0
+  - trimesh=3.16.3
+  - shapely=2.0.1
+  - matplotlib=3.6.2
+  - pandas=1.5.2
+  - tqdm=4.64.1
+  - pyopengl=3.1.5
+  - cython=0.29.32
+  - pip
+  - pip:
+    - clip @ git+https://github.com/openai/CLIP.git
+    - rembg[gpu]>=0.0.46
+    - pytorch3d>=0.7.2
+    - pytorch-msssim>=0.2.1
+    - wandb>=0.13.0
